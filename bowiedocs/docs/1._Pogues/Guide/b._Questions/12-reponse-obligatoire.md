@@ -16,6 +16,8 @@
 - ❌ `Tableau` [:octicons-file-symlink-file-16:](../b._Questions/Tableaux/index.md)
 
 
+!!! info - "Dans le cas des questions à choix unique avec recherche sur liste (suggester), si on combine recherche sur liste et réponse libre, le caractère obligatoire assure que l'enquêté a soit sélectionné une modalité dans la liste de nomenclature associée à la question soit conservé le texte saisi." 
+
 !!! danger "Pour les QCU liste de codes, ne fonctionne pas s'il y a un ["Préciser"](../g._Listes_de_codes/index.md#ajouter-un-preciser) sur l'une des modalités"
     
     Actuellement on peut combiner dans Pogues Variable obligatoire et demande de clarification mais cela ne fonctionne pas en visualisation, le caractère obligatoire est KO. <br>
