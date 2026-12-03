@@ -441,7 +441,17 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://inseefr.github.io/Bowie/versions/2026/11/17/-des-habilitations-pour-s%C3%A9curiser-la-modification-des-questionnaires/</loc>
+         <lastmod>2026-12-03</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://inseefr.github.io/Bowie/versions/2026/09/29/-affecter-un-nouveau-timbre-%C3%A0-un-questionnaire/</loc>
+         <lastmod>2026-12-03</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://inseefr.github.io/Bowie/versions/2026/12/03/-qcu-recherche-sur-liste-avec-r%C3%A9ponse-obligatoire/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
@@ -516,12 +526,12 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://inseefr.github.io/Bowie/versions/category/bowie/</loc>
+         <loc>https://inseefr.github.io/Bowie/versions/category/pogues/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://inseefr.github.io/Bowie/versions/category/pogues/</loc>
+         <loc>https://inseefr.github.io/Bowie/versions/category/bowie/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
@@ -532,6 +542,11 @@
     </url>
     <url>
          <loc>https://inseefr.github.io/Bowie/versions/page/2/</loc>
+         <lastmod>2026-12-03</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://inseefr.github.io/Bowie/versions/archive/2026/page/2/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
