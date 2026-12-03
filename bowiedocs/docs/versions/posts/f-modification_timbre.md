@@ -4,8 +4,6 @@ categories:
   - Pogues
 authors: 
     - bowie_team
-links:
-  - test: index.md
 search:
   boost: 0.5
 ---
