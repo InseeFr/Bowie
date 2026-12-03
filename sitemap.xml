@@ -501,12 +501,22 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://inseefr.github.io/Bowie/versions/2026/11/10/-bowie-1310/</loc>
+         <lastmod>2026-12-03</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://inseefr.github.io/Bowie/versions/archive/2026/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
          <loc>https://inseefr.github.io/Bowie/versions/archive/2025/</loc>
+         <lastmod>2026-12-03</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://inseefr.github.io/Bowie/versions/category/bowie/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
@@ -521,12 +531,12 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://inseefr.github.io/Bowie/versions/category/bowie/</loc>
+         <loc>https://inseefr.github.io/Bowie/versions/page/2/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>https://inseefr.github.io/Bowie/versions/page/2/</loc>
+         <loc>https://inseefr.github.io/Bowie/versions/category/bowie/page/2/</loc>
          <lastmod>2026-12-03</lastmod>
          <changefreq>daily</changefreq>
     </url>
