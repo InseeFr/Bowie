@@ -53,7 +53,7 @@ Dans un **but pédagogique**, nous allons créer des variables calculées qui pe
 
 Pour voir ce qu'il y a dans la variable globale donnant le prénom du premier parent, on va par exemple on va créer `PARENT1_PRENOM` avec la formule suivante
 ```
-nvl(`GLOBAL_PARENT1_PRENOM,"") 
+nvl(GLOBAL_PARENT1_PRENOM,"") 
 ```
 qui correspond à la variable brute avec gestion du null. Les variables sont de niveau de calcul la boucle dans laquelle on collecte la variable source du prénom. Vous remarquez ici qu'on utilise les variables globales sans les entourer de `$` comme pour `GLOBAL_ITERATION_INDEX`.
 
